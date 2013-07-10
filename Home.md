@@ -3,7 +3,7 @@
 #### Beginner? ####
 Try the [Getting Started](https://github.com/Knockout-Contrib/KoGrid/wiki/Getting-Started) Page
 
-***
+***https://github.com/ericmbarnard/KoGrid/wiki
 #### Looking for more? ####
 Check these out:
 
@@ -17,7 +17,7 @@ Check these out:
 
 ***
 #### Need something more hands-on? ####
-Check out the [Examples](https://Knockout-Contrib/KoGrid/wiki/examples)
+Check out the [Examples](https://github.com/Knockout-Contrib/KoGrid/wiki/examples)
 
 ***
 #### Interested in Contributing or Building KoGrid yourself? ####
