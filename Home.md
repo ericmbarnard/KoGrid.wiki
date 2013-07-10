@@ -17,7 +17,7 @@ Check these out:
 
 ***
 #### Need something more hands-on? ####
-Check out the [Examples](http://ericmbarnard.github.com/KoGrid/#/examples)
+Check out the [Examples](https://Knockout-Contrib/KoGrid/wiki/examples)
 
 ***
 #### Interested in Contributing or Building KoGrid yourself? ####
