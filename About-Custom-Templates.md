@@ -41,7 +41,7 @@ Once you have defined the custom cell template, you can add it to your `colDefs`
 ```html
 colDefs: [{ field: 'firstName', displayName: 'First Name', cellTemplate: TemplateAsString }]
 ```
-Prior to 2.0 the cellTemplates required script element ids for cellTemplates. That is no longer necessary. You can just pass the template as a string to the column definition. this means you can get the string from anywhere: an ajax call to a partial html file, a `document.getElementById().innerHTML` or `$('#MyTemplateID').html()` call using some existing templates, etc...
+Prior to 2.0 the cellTemplates required script element ids for cellTemplates. That is no longer necessary (or supported). You can just pass the template as a string to the column definition. this means you can get the string from anywhere: an ajax call to a partial html file, a `document.getElementById().innerHTML` or `$('#MyTemplateID').html()` call using some existing templates, etc...
 
 ***
 ## Row Templates ##
