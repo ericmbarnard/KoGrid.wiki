@@ -1,5 +1,5 @@
 * [Simple Example](https://github.com/Knockout-Contrib/KoGrid/examples/SimpleExample.html) : Shows the absolute bare-minimum needed to get up and running
 * [Defined Columns Example](https://github.com/Knockout-Contrib/KoGrid/examples/DefinedColumns.html) : Shows a grid with columns defined
-* [Complex Example with Server Side Paging, Filtering, Sorting](https://github.com/Knockout-Contrib/KoGrid/examples/Complex-Server-Side-Paging.html) : Shows an example that easily allows server-side paging, sorting, and filtering
+* [Complex Example with Server Side Paging, Filtering, Sorting](https://github.com/Knockout-Contrib/KoGrid/examples/Complex-Server-Side-Paging.html) : Shows an example that easily allows server-side paging, sorting, and filtering (LINK DOESN'T WORK) Correct one?
 * [Large Data Set](https://github.com/Knockout-Contrib/KoGrid/examples/LargeData.html) : 10000+ rows! Shows virtualized scrolling, sorting and filtering
 * [Master-Details](https://github.com/Knockout-Contrib/KoGrid/examples/MasterDetails.html) : Shows an example of Master-Detail display (click on row to display details)
